@@ -2,7 +2,7 @@
   "type": "micro",
   "wake_word": "oye_manolo",
   "author": "TuNombre",
-  "website": "https://github.com/tuuser/oye_manolo",
+  "website": "https://raw.githubusercontent.com/xviti/oye_lolo/main/oye_manolo/stream_state_internal_quant.tflite",
   "model": "stream_state_internal_quant.tflite",
   "trained_languages": [
     "es"
